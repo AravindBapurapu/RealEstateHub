@@ -1,0 +1,2 @@
+import PropertyCard from './PropertyCard';
+export default function PropertyGrid({properties}) { return <div className="property-grid">{properties.map(p=><PropertyCard key={p.id} property={p}/>)}</div>; }
