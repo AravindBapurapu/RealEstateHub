@@ -22,7 +22,7 @@ export default function Footer() {
         </div>
         <div className="footer-bottom">
             <span>© 2026 EstateHub</span>
-            <span>Built for the Real Estate Property Listing Assessment</span>
+            <span>Built for the Real Estate Property Listing</span>
         </div>
     </footer>
 }
